@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "tf-core-gallery-tfstate-{tf-core-lab01-bucket}"
+    bucket       = "tf-core-lab01-bucket"
     key          = "global/terraform.tfstate"
     region       = "ap-northeast-2"
     encrypt      = true
