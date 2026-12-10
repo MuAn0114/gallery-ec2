@@ -68,7 +68,7 @@ locals {
   s3bucket = {
     name = "app"
 
-    bucket = "${local.namespace}-app-{tf-core-lab01-bucket}"
+    bucket = "${local.namespace}-app-tf-core-lab01-bucket"
 
     force_destroy = true
 
